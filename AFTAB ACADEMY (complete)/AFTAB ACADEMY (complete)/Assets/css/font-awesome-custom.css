@@ -1,0 +1,68 @@
+/*!
+ * Font Awesome Custom CSS - Offline Package
+ * This file imports the offline Font Awesome package instead of using CDN
+ */
+
+/* Import the main Font Awesome CSS file */
+@import url('all.min.css');
+
+/* Additional custom styles for Font Awesome icons */
+:root {
+    --fa-style-family: "Font Awesome 7 Free";
+    --fa-font-solid: normal 900 1em/1 "Font Awesome 7 Free";
+    --fa-font-regular: normal 400 1em/1 "Font Awesome 7 Free";
+    --fa-font-brands: normal 400 1em/1 "Font Awesome 7 Brands";
+}
+
+.fa, .fas, .far, .fal, .fab {
+    font-family: var(--fa-style-family, "Font Awesome 7 Free");
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-style: normal;
+    font-variant: normal;
+    line-height: 1;
+    text-rendering: auto;
+}
+
+/* Ensure proper font weights */
+.fa, .fas, .fa-solid {
+    font-weight: 900;
+}
+
+.far, .fa-regular {
+    font-weight: 400;
+}
+
+.fab, .fa-brands {
+    font-family: "Font Awesome 7 Brands";
+    font-weight: 400;
+}
+
+/* Custom icon styles for the school management system */
+.icon-lg {
+    font-size: 1.5em;
+}
+
+.icon-xl {
+    font-size: 2em;
+}
+
+.text-primary {
+    color: #007bff;
+}
+
+.text-success {
+    color: #28a745;
+}
+
+.text-danger {
+    color: #dc3545;
+}
+
+.text-warning {
+    color: #ffc107;
+}
+
+.text-info {
+    color: #17a2b8;
+}

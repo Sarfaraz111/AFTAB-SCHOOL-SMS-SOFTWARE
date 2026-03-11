@@ -1,0 +1,10 @@
+CREATE TABLE IF NOT EXISTS `expenses` (
+  `id` INT NOT NULL AUTO_INCREMENT,
+  `amount` DECIMAL(12,2) NOT NULL,
+  `category` VARCHAR(64) NOT NULL,
+  `description` VARCHAR(255),
+  `month` VARCHAR(16) NOT NULL,
+  `year` INT NOT NULL,
+  `created_at` TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
